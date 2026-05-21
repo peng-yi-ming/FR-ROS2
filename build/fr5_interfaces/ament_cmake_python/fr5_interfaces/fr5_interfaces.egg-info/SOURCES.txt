@@ -1,0 +1,6 @@
+setup.py
+fr5_interfaces/__init__.py
+fr5_interfaces.egg-info/PKG-INFO
+fr5_interfaces.egg-info/SOURCES.txt
+fr5_interfaces.egg-info/dependency_links.txt
+fr5_interfaces.egg-info/top_level.txt

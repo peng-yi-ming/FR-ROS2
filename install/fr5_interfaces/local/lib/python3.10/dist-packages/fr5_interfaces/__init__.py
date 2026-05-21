@@ -1,0 +1,1 @@
+/home/pym/fr5_ws/build/fr5_interfaces/rosidl_generator_py/fr5_interfaces/__init__.py

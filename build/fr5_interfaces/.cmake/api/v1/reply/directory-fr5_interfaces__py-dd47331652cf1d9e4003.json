@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "fr5_interfaces__py",
+		"source" : "/home/pym/fr5_ws/build/fr5_interfaces/fr5_interfaces__py"
+	}
+}

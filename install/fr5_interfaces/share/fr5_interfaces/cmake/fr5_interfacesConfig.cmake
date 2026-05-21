@@ -1,0 +1,1 @@
+/home/pym/fr5_ws/build/fr5_interfaces/ament_cmake_core/fr5_interfacesConfig.cmake

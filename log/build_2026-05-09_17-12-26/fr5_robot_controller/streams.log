@@ -1,0 +1,17 @@
+[0.355s] Invoking command in '/home/pym/fr5_ws/build/fr5_robot_controller': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/pym/fr5_ws/build/fr5_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pym/fr5_ws/install/fr5_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pym/fr5_ws/build/fr5_robot_controller/build --no-deps symlink_data
+[0.498s] running develop
+[0.585s] running egg_info
+[0.585s] writing fr5_robot_controller.egg-info/PKG-INFO
+[0.585s] writing dependency_links to fr5_robot_controller.egg-info/dependency_links.txt
+[0.585s] writing entry points to fr5_robot_controller.egg-info/entry_points.txt
+[0.585s] writing requirements to fr5_robot_controller.egg-info/requires.txt
+[0.585s] writing top-level names to fr5_robot_controller.egg-info/top_level.txt
+[0.585s] reading manifest file 'fr5_robot_controller.egg-info/SOURCES.txt'
+[0.585s] writing manifest file 'fr5_robot_controller.egg-info/SOURCES.txt'
+[0.586s] running build_ext
+[0.586s] Creating /home/pym/fr5_ws/install/fr5_robot_controller/lib/python3.10/site-packages/fr5-robot-controller.egg-link (link to .)
+[0.587s] Installing move_to_pose_server script to /home/pym/fr5_ws/install/fr5_robot_controller/lib/fr5_robot_controller
+[0.587s] 
+[0.587s] Installed /home/pym/fr5_ws/build/fr5_robot_controller
+[0.587s] running symlink_data
+[0.603s] Invoked command in '/home/pym/fr5_ws/build/fr5_robot_controller' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/pym/fr5_ws/build/fr5_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pym/fr5_ws/install/fr5_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pym/fr5_ws/build/fr5_robot_controller/build --no-deps symlink_data

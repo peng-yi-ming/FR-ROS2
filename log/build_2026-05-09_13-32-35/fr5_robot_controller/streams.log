@@ -1,0 +1,28 @@
+[0.318s] Invoking command in '/home/pym/fr5_ws/build/fr5_robot_controller': AMENT_PREFIX_PATH=/home/pym/fr5_ws/install/fr5_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pym/fr5_ws/install/fr5_interfaces:${CMAKE_PREFIX_PATH} CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/pym/fr5_ws/install/fr5_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pym/fr5_ws/build/fr5_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pym/fr5_ws/install/fr5_robot_controller/lib/python3.10/site-packages:/home/pym/fr5_ws/install/fr5_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pym/fr5_ws/build/fr5_robot_controller/build --no-deps symlink_data
+[0.449s] running develop
+[0.522s] running egg_info
+[0.522s] creating fr5_robot_controller.egg-info
+[0.522s] writing fr5_robot_controller.egg-info/PKG-INFO
+[0.522s] writing dependency_links to fr5_robot_controller.egg-info/dependency_links.txt
+[0.522s] writing entry points to fr5_robot_controller.egg-info/entry_points.txt
+[0.522s] writing requirements to fr5_robot_controller.egg-info/requires.txt
+[0.523s] writing top-level names to fr5_robot_controller.egg-info/top_level.txt
+[0.523s] writing manifest file 'fr5_robot_controller.egg-info/SOURCES.txt'
+[0.523s] reading manifest file 'fr5_robot_controller.egg-info/SOURCES.txt'
+[0.523s] writing manifest file 'fr5_robot_controller.egg-info/SOURCES.txt'
+[0.524s] running build_ext
+[0.524s] Creating /home/pym/fr5_ws/install/fr5_robot_controller/lib/python3.10/site-packages/fr5-robot-controller.egg-link (link to .)
+[0.524s] Installing move_to_pose_server script to /home/pym/fr5_ws/install/fr5_robot_controller/lib/fr5_robot_controller
+[0.524s] 
+[0.525s] Installed /home/pym/fr5_ws/build/fr5_robot_controller
+[0.525s] running symlink_data
+[0.525s] creating /home/pym/fr5_ws/install/fr5_robot_controller/share/ament_index
+[0.525s] creating /home/pym/fr5_ws/install/fr5_robot_controller/share/ament_index/resource_index
+[0.525s] creating /home/pym/fr5_ws/install/fr5_robot_controller/share/ament_index/resource_index/packages
+[0.525s] symbolically linking /home/pym/fr5_ws/build/fr5_robot_controller/resource/fr5_robot_controller -> /home/pym/fr5_ws/install/fr5_robot_controller/share/ament_index/resource_index/packages
+[0.525s] symbolically linking /home/pym/fr5_ws/build/fr5_robot_controller/package.xml -> /home/pym/fr5_ws/install/fr5_robot_controller/share/fr5_robot_controller
+[0.525s] creating /home/pym/fr5_ws/install/fr5_robot_controller/share/fr5_robot_controller/launch
+[0.525s] symbolically linking /home/pym/fr5_ws/build/fr5_robot_controller/launch/bringup.launch.py -> /home/pym/fr5_ws/install/fr5_robot_controller/share/fr5_robot_controller/launch
+[0.525s] creating /home/pym/fr5_ws/install/fr5_robot_controller/share/fr5_robot_controller/config
+[0.525s] symbolically linking /home/pym/fr5_ws/build/fr5_robot_controller/config/calibration.yaml -> /home/pym/fr5_ws/install/fr5_robot_controller/share/fr5_robot_controller/config
+[0.538s] Invoked command in '/home/pym/fr5_ws/build/fr5_robot_controller' returned '0': AMENT_PREFIX_PATH=/home/pym/fr5_ws/install/fr5_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pym/fr5_ws/install/fr5_interfaces:${CMAKE_PREFIX_PATH} CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/pym/fr5_ws/install/fr5_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pym/fr5_ws/build/fr5_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pym/fr5_ws/install/fr5_robot_controller/lib/python3.10/site-packages:/home/pym/fr5_ws/install/fr5_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pym/fr5_ws/build/fr5_robot_controller/build --no-deps symlink_data

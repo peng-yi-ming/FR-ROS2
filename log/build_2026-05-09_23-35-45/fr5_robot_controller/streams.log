@@ -1,0 +1,17 @@
+[0.312s] Invoking command in '/home/pym/fr5_ws/build/fr5_robot_controller': AMENT_PREFIX_PATH=/home/pym/fr5_ws/install/fr5_interfaces CMAKE_PREFIX_PATH=/home/pym/fr5_ws/install/fr5_interfaces CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/pym/fr5_ws/install/fr5_interfaces/lib PYTHONPATH=/home/pym/fr5_ws/build/fr5_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pym/fr5_ws/install/fr5_robot_controller/lib/python3.10/site-packages:/home/pym/fr5_ws/install/fr5_interfaces/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pym/fr5_ws/build/fr5_robot_controller/build --no-deps symlink_data
+[0.428s] running develop
+[0.473s] running egg_info
+[0.473s] writing fr5_robot_controller.egg-info/PKG-INFO
+[0.473s] writing dependency_links to fr5_robot_controller.egg-info/dependency_links.txt
+[0.473s] writing entry points to fr5_robot_controller.egg-info/entry_points.txt
+[0.473s] writing requirements to fr5_robot_controller.egg-info/requires.txt
+[0.473s] writing top-level names to fr5_robot_controller.egg-info/top_level.txt
+[0.474s] reading manifest file 'fr5_robot_controller.egg-info/SOURCES.txt'
+[0.476s] writing manifest file 'fr5_robot_controller.egg-info/SOURCES.txt'
+[0.476s] running build_ext
+[0.476s] Creating /home/pym/fr5_ws/install/fr5_robot_controller/lib/python3.10/site-packages/fr5-robot-controller.egg-link (link to .)
+[0.477s] Installing move_to_pose_server script to /home/pym/fr5_ws/install/fr5_robot_controller/lib/fr5_robot_controller
+[0.477s] 
+[0.477s] Installed /home/pym/fr5_ws/build/fr5_robot_controller
+[0.477s] running symlink_data
+[0.496s] Invoked command in '/home/pym/fr5_ws/build/fr5_robot_controller' returned '0': AMENT_PREFIX_PATH=/home/pym/fr5_ws/install/fr5_interfaces CMAKE_PREFIX_PATH=/home/pym/fr5_ws/install/fr5_interfaces CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/pym/fr5_ws/install/fr5_interfaces/lib PYTHONPATH=/home/pym/fr5_ws/build/fr5_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pym/fr5_ws/install/fr5_robot_controller/lib/python3.10/site-packages:/home/pym/fr5_ws/install/fr5_interfaces/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pym/fr5_ws/build/fr5_robot_controller/build --no-deps symlink_data

@@ -1,0 +1,6 @@
+{
+  "package_name": "fr5_interfaces",
+  "non_idl_tuples": [
+    "/home/pym/fr5_ws/src/fr5_interfaces:srv/MoveToPose.srv"
+  ]
+}

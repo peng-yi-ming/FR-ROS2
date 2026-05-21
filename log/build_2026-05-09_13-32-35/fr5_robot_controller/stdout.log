@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating fr5_robot_controller.egg-info
+writing fr5_robot_controller.egg-info/PKG-INFO
+writing dependency_links to fr5_robot_controller.egg-info/dependency_links.txt
+writing entry points to fr5_robot_controller.egg-info/entry_points.txt
+writing requirements to fr5_robot_controller.egg-info/requires.txt
+writing top-level names to fr5_robot_controller.egg-info/top_level.txt
+writing manifest file 'fr5_robot_controller.egg-info/SOURCES.txt'
+reading manifest file 'fr5_robot_controller.egg-info/SOURCES.txt'
+writing manifest file 'fr5_robot_controller.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/pym/fr5_ws/install/fr5_robot_controller/lib/python3.10/site-packages/fr5-robot-controller.egg-link (link to .)
+Installing move_to_pose_server script to /home/pym/fr5_ws/install/fr5_robot_controller/lib/fr5_robot_controller
+
+Installed /home/pym/fr5_ws/build/fr5_robot_controller
+running symlink_data
+creating /home/pym/fr5_ws/install/fr5_robot_controller/share/ament_index
+creating /home/pym/fr5_ws/install/fr5_robot_controller/share/ament_index/resource_index
+creating /home/pym/fr5_ws/install/fr5_robot_controller/share/ament_index/resource_index/packages
+symbolically linking /home/pym/fr5_ws/build/fr5_robot_controller/resource/fr5_robot_controller -> /home/pym/fr5_ws/install/fr5_robot_controller/share/ament_index/resource_index/packages
+symbolically linking /home/pym/fr5_ws/build/fr5_robot_controller/package.xml -> /home/pym/fr5_ws/install/fr5_robot_controller/share/fr5_robot_controller
+creating /home/pym/fr5_ws/install/fr5_robot_controller/share/fr5_robot_controller/launch
+symbolically linking /home/pym/fr5_ws/build/fr5_robot_controller/launch/bringup.launch.py -> /home/pym/fr5_ws/install/fr5_robot_controller/share/fr5_robot_controller/launch
+creating /home/pym/fr5_ws/install/fr5_robot_controller/share/fr5_robot_controller/config
+symbolically linking /home/pym/fr5_ws/build/fr5_robot_controller/config/calibration.yaml -> /home/pym/fr5_ws/install/fr5_robot_controller/share/fr5_robot_controller/config

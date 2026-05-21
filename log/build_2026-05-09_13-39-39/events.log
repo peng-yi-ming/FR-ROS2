@@ -1,0 +1,4 @@
+[0.000000] (-) TimerEvent: {}
+[0.000182] (-) JobUnselected: {'identifier': 'fr5_interfaces'}
+[0.000209] (-) JobUnselected: {'identifier': 'fr5_robot_controller'}
+[0.000458] (-) EventReactorShutdown: {}

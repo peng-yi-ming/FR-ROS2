@@ -1,0 +1,3 @@
+[console_scripts]
+move_to_pose_server = fr5_robot_controller.move_to_pose_server:main
+

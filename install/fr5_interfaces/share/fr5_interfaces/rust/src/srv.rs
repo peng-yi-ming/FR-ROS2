@@ -1,0 +1,1 @@
+/home/pym/fr5_ws/build/fr5_interfaces/rosidl_generator_rs/fr5_interfaces/rust/src/srv.rs

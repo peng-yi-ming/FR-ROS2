@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -n \"ERR_\\\\|error_code\\\\|GetErrorCode\\\\|GetSafetyCode\\\\|SoftLimit\\\\|SOFT_LIMIT\\\\|-14\\\\|return.*14\" /home/pym/fr_ws/fr3_gemini_planar_calibration-main/fairino/Robot.py | head -30)",
+      "Read(//home/pym/fr_ws/fr3_gemini_planar_calibration-main/fairino/**)"
+    ]
+  }
+}

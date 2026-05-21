@@ -1,0 +1,1 @@
+/home/pym/fr5_ws/build/fr5_robot_controller/launch/bringup.launch.py

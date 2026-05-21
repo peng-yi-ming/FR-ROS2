@@ -1,0 +1,45 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from fr5_interfaces/srv/MoveToPose.srv
+// generated code does not contain a copyright notice
+
+
+module fr5_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "机器人 base_link 坐标系下的目标位姿")
+    struct MoveToPose_Request {
+      @verbatim (language="comment", text=
+        "mm，或像素 u (用于 /move_to_pixel)")
+      double x;
+
+      @verbatim (language="comment", text=
+        "mm，或像素 v")
+      double y;
+
+      @verbatim (language="comment", text=
+        "mm，默认使用标定平面高度")
+      double z;
+
+      @verbatim (language="comment", text=
+        "deg，默认 180 (夹爪垂直向下)")
+      double roll;
+
+      @verbatim (language="comment", text=
+        "deg，默认 0")
+      double pitch;
+
+      @verbatim (language="comment", text=
+        "deg，默认 0")
+      double yaw;
+
+      @verbatim (language="comment", text=
+        "运动时间 秒，默认 2.0")
+      double duration;
+    };
+    struct MoveToPose_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};
